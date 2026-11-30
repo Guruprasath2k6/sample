@@ -1,1 +1,5 @@
-hello this my 4 git code......
+git clone http
+new files
+git add "filename"    it store in straitarea
+git commit -m ""
+git push origin main
